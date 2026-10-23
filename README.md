@@ -1,6 +1,6 @@
-<p align="center"><a href="https://canessasyslabs.com/aletheion/"><img src="assets/hero.svg" width="100%" alt="Aletheion: Forensic text analysis engine. Locates correspondences between an authorized document and a supplied corpus, records the evidence, and states what has not been established."></a></p>
+<p align="center"><a href="https://canessasyslabs.com/aletheion/"><img src="assets/hero.svg" width="100%" alt="Aletheion: Forensic text analysis engine. Find the passage. Keep the evidence. Reviews an authorized document against a finite source corpus you supply, locating lexical correspondences and preserving the records needed to examine them."></a></p>
 
-<p align="center"><img src="assets/badges.svg" alt="Status Research prototype · version 0.1.1 · engine 0.4.0 · Research engine · All rights reserved"></p>
+<p align="center"><img src="assets/badges.svg" alt="Status Private release · research · version 0.1.2 · engine 0.4.0 · Plugin · Skill · Research engine · All rights reserved"></p>
 
 <p align="center"><a href="https://canessasyslabs.com/aletheion/"><b>See it on canessasyslabs.com&nbsp;&nbsp;→</b></a></p>
 
@@ -23,7 +23,7 @@ Aletheion helps reviewers examine an authorized document against a finite source
 <a name="where-it-stands"></a>
 <img src="assets/ch-where-it-stands.svg" width="100%" alt="04 Where it stands: Honest status, enforced by the build">
 
-<img src="assets/status.svg" width="100%" alt="Status: now Testing; release 0.1.1 · engine 0.4.0 · private repo; next Measure accuracy on a blind labeled corpus and run a real PDF end to end.">
+<img src="assets/status.svg" width="100%" alt="Status: now Testing; release 0.1.2 · private ChatGPT plugin; next Measure accuracy on a blind labeled corpus and run a real PDF end to end.">
 
 <img src="assets/stack.svg" width="100%" alt="Built with Python 3.10+, macOS PDFKit, Optional model adapters (no models bundled)">
 
