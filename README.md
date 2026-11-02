@@ -1,4 +1,4 @@
-<p align="center"><a href="https://canessasyslabs.com/aletheion/"><img src="assets/hero.svg" width="100%" alt="Aletheion: Forensic text analysis engine. Find the passage. Keep the evidence. Reviews an authorized document against a finite source corpus you supply, locating lexical correspondences and preserving the records needed to examine them."></a></p>
+<p align="center"><a href="https://canessasyslabs.com/aletheion/"><img src="assets/hero.svg" width="100%" alt="Aletheion: Forensic text analysis engine. Find the passage. Keep the evidence. Reviews an authorized document against a source corpus you supply and keeps the records to examine each match."></a></p>
 
 <p align="center"><img src="assets/badges.svg" alt="Status Private release · research · version 0.1.2 · engine 0.4.0 · Plugin · Skill · Research engine · All rights reserved"></p>
 
@@ -21,11 +21,11 @@ Aletheion helps reviewers examine an authorized document against a finite source
 
 
 <a name="where-it-stands"></a>
-<img src="assets/ch-where-it-stands.svg" width="100%" alt="04 Where it stands: Honest status, enforced by the build">
+<img src="assets/ch-where-it-stands.svg" width="100%" alt="04 Current release: The version you can use today">
 
-<img src="assets/status.svg" width="100%" alt="Status: now Testing; release 0.1.2 · private ChatGPT plugin; next Measure accuracy on a blind labeled corpus and run a real PDF end to end.">
+<img src="assets/status.svg" width="100%" alt="Released version 0.1.2 · private ChatGPT plugin. What it gives you: Compares an authorized document, on your machine, against a source corpus you supply; Saves an evidence package with extraction details, offsets and hashes; Marks stages it could not run as unavailable; never gives an AI-authorship score">
 
-<img src="assets/stack.svg" width="100%" alt="Built with Python 3.10+, macOS PDFKit, Optional model adapters (no models bundled)">
+<img src="assets/stack.svg" width="100%" alt="Delivered as Agent plugin · local engine; code: Python 87%, Swift 7%, JavaScript 6%">
 
 <a href="https://canessasyslabs.com/aletheion/"><img src="assets/closing.svg" width="100%" alt="Evidence, never verdicts. See Aletheion on canessasyslabs.com"></a>
 
